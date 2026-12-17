@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Kaleab Hagos, third-year Information Science student at Mekelle University, aiming for a technical computer career.">
+  <title>Kaleab Hagos | Information Science Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ 1. NAVIGATION BAR ============ -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <span class="led" aria-hidden="true"></span>Kaleab Hagos
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainMenu" aria-controls="mainMenu"
+                aria-expanded="false" aria-label="Open or close the menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <button id="themeToggle" class="btn btn-sm btn-outline-theme" type="button"
+                      aria-pressed="false">Dark mode</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 2. HERO SECTION ============ -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p id="greeting" class="greeting">Welcome</p>
+            <h1 class="display-name">Kaleab Hagos</h1>
+            <p class="role">Information Science student and aspiring computer technician</p>
+            <p class="lead-text">
+              I'm in my third year at Mekelle University. I enjoy fixing computers,
+              building networks, and making simple websites that work well on any screen.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a href="#projects" class="btn btn-theme btn-lg">View my projects</a>
+              <a href="#contact" class="btn btn-outline-theme btn-lg">Contact me</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2">
+            <div class="photo-wrap mx-auto">
+              <img src="images/profile.jpg" alt="Portrait of Kaleab Hagos" class="profile-photo" width="800" height="800">
+              <span class="photo-tag">Year 3, Mekelle University</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ABOUT ME SECTION ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="row g-5">
+          <div class="col-md-7">
+            <p>
+              I'm Kaleab Hagos, a third-year Information Science student at
+              Mekelle University. My studies cover how information is collected,
+              stored, protected, and delivered, and I like the practical side best:
+              the hardware, the networks, and the software that people depend on every day.
+            </p>
+            <p>
+              Outside lectures I practise by troubleshooting computers, setting up small
+              networks, and building web pages with HTML, CSS, Bootstrap, and JavaScript.
+              I learn fastest when I can break something, find the cause, and fix it.
+            </p>
+            <p>
+              My goal is a technical computer career, starting as an IT support or
+              network technician and growing toward system administration and
+              network engineering.
+            </p>
+          </div>
+          <div class="col-md-5">
+            <dl class="facts">
+              <div class="fact">
+                <dt>University</dt>
+                <dd>Mekelle University</dd>
+              </div>
+              <div class="fact">
+                <dt>Department</dt>
+                <dd>Information Science</dd>
+              </div>
+              <div class="fact">
+                <dt>Year</dt>
+                <dd>3rd year</dd>
+              </div>
+              <div class="fact">
+                <dt>Career goal</dt>
+                <dd>Computer technical roles: IT support, networking, systems</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. SKILLS AND PROJECTS SECTION ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-intro">What I work with, grouped by area. The bars show how comfortable I am today.</p>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <h3 class="skill-group">Web development</h3>
+            <div class="skill">
+              <div class="skill-head"><span>HTML5</span><span>90%</span></div>
+              <div class="progress" role="progressbar" aria-label="HTML5" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:90%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>CSS3</span><span>85%</span></div>
+              <div class="progress" role="progressbar" aria-label="CSS3" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:85%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Bootstrap 5</span><span>85%</span></div>
+              <div class="progress" role="progressbar" aria-label="Bootstrap 5" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:85%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>JavaScript</span><span>70%</span></div>
+              <div class="progress" role="progressbar" aria-label="JavaScript" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:70%"></div></div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <h3 class="skill-group">Programming</h3>
+            <div class="skill">
+              <div class="skill-head"><span>C++</span><span>70%</span></div>
+              <div class="progress" role="progressbar" aria-label="C++" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:70%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Java</span><span>65%</span></div>
+              <div class="progress" role="progressbar" aria-label="Java" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:65%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>SQL and databases</span><span>70%</span></div>
+              <div class="progress" role="progressbar" aria-label="SQL and databases" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:70%"></div></div>
+            </div>
+          </div>
+
+          <div class="col-md-12 col-lg-4">
+            <h3 class="skill-group">Technical support</h3>
+            <div class="skill">
+              <div class="skill-head"><span>PC hardware and troubleshooting</span><span>85%</span></div>
+              <div class="progress" role="progressbar" aria-label="PC hardware and troubleshooting" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:85%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Networking basics</span><span>75%</span></div>
+              <div class="progress" role="progressbar" aria-label="Networking basics" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:75%"></div></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Windows and Linux</span><span>75%</span></div>
+              <div class="progress" role="progressbar" aria-label="Windows and Linux" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:75%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div id="projects" class="projects-block">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-intro">Three projects that show my technical direction. Use the filters to narrow them down.</p>
+
+          <div class="filters mb-4" role="group" aria-label="Filter projects by category">
+            <button type="button" class="btn btn-sm filter-btn active" data-filter="all">All</button>
+            <button type="button" class="btn btn-sm filter-btn" data-filter="network">Networking</button>
+            <button type="button" class="btn btn-sm filter-btn" data-filter="web">Web</button>
+            <button type="button" class="btn btn-sm filter-btn" data-filter="systems">Systems</button>
+          </div>
+
+          <div class="row g-4" id="projectGrid">
+            <div class="col-md-6 col-lg-4 project-item" data-category="network">
+              <div class="card project-card h-100">
+                <div class="card-body d-flex flex-column">
+                  <span class="project-type">Networking</span>
+                  <h3 class="card-title h5">Campus Lab Network Design</h3>
+                  <p class="card-text">
+                    A planned network for a 30-computer university lab: IP addressing with
+                    subnets, VLANs for students and staff, and a wired plus Wi-Fi layout,
+                    tested in a simulator before any hardware is bought.
+                  </p>
+                  <p class="tech">Cisco Packet Tracer, VLANs, subnetting, DHCP</p>
+                  <button class="btn btn-theme mt-auto align-self-start" type="button"
+                          data-bs-toggle="modal" data-bs-target="#projectModal"
+                          data-title="Campus Lab Network Design"
+                          data-text="Goal: give a 30-computer lab reliable, organised network access. I divided the lab into subnets, separated students and staff with VLANs, configured DHCP so computers get addresses automatically, and tested connectivity with ping and traceroute in Cisco Packet Tracer. Result: a network diagram, configuration notes, and a short report.">
+                    View details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 project-item" data-category="systems web">
+              <div class="card project-card h-100">
+                <div class="card-body d-flex flex-column">
+                  <span class="project-type">Systems and web</span>
+                  <h3 class="card-title h5">Lab Equipment Tracker</h3>
+                  <p class="card-text">
+                    A web app where a lab technician records computers, projectors, and
+                    cables, marks which are working or broken, and sees who borrowed what.
+                  </p>
+                  <p class="tech">HTML5, Bootstrap 5, JavaScript, PHP, MySQL</p>
+                  <button class="btn btn-theme mt-auto align-self-start" type="button"
+                          data-bs-toggle="modal" data-bs-target="#projectModal"
+                          data-title="Lab Equipment Tracker"
+                          data-text="Goal: replace paper lists in a computer lab. Features: add, edit, and delete equipment; mark items as working, borrowed, or under repair; search by name or status; and a simple page showing how many items need attention. Built with a Bootstrap interface, JavaScript for search and forms, and a PHP and MySQL back end.">
+                    View details
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 project-item" data-category="web">
+              <div class="card project-card h-100">
+                <div class="card-body d-flex flex-column">
+                  <span class="project-type">Web</span>
+                  <h3 class="card-title h5">PC Troubleshooting Guide</h3>
+                  <p class="card-text">
+                    A step-by-step website for common computer problems such as a PC
+                    that won't boot, slow performance, or no internet. Pick a symptom
+                    and follow the checks.
+                  </p>
+                  <p class="tech">HTML5, CSS3, JavaScript</p>
+                  <button class="btn btn-theme mt-auto align-self-start" type="button"
+                          data-bs-toggle="modal" data-bs-target="#projectModal"
+                          data-title="PC Troubleshooting Guide"
+                          data-text="Goal: help classmates and office staff fix common problems without waiting for a technician. The guide lists symptoms, then shows a short checklist for each one: power, cables, drivers, storage, and network settings. JavaScript shows only the checklist for the chosen symptom, and the page works well on a phone.">
+                    View details
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. CONTACT SECTION ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-intro">Looking for an intern, a teammate, or a technician? Send me a message.</p>
+            <ul class="list-unstyled contact-list">
+              <li><span>Email</span><a href="mailto:Kalabhagos333@gmail.com">Kalabhagos333@gmail.com</a></li>
+              <li><span>Phone</span><a href="tel:+251933350573">0933 350 573</a></li>
+              <li><span>Location</span>Mekelle University, Ethiopia</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="fullName" class="form-label">Full name</label>
+                <input type="text" class="form-control" id="fullName" name="fullName" autocomplete="name" placeholder="Your full name">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" name="email" autocomplete="email" placeholder="you@example.com">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" placeholder="How can I help?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-theme">Send message</button>
+              <p id="formFeedback" class="mt-3 mb-0" role="alert" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 6. FOOTER SECTION ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-5">
+          <p class="footer-name mb-1">Kaleab Hagos</p>
+          <a href="mailto:Kalabhagos333@gmail.com">Kalabhagos333@gmail.com</a>
+        </div>
+        <div class="col-md-4">
+          <ul class="list-inline mb-0">
+            <!-- Replace these with your own GitHub and LinkedIn profile URLs -->
+            <li class="list-inline-item"><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+            <li class="list-inline-item"><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 text-md-end">
+          <a href="#home" class="btn btn-sm btn-outline-theme">Back to top</a>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright mb-0">&copy; <span id="year">2026</span> Kaleab Hagos. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Project details modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title h5" id="projectModalTitle">Project</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="projectModalText"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS and custom script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,357 @@
+/* =========================================================
+   Kaleab Hagos Portfolio - custom styles
+   Idea: a technician's workbench. Cool grey "chassis" surfaces,
+   a teal cable accent, and one amber status LED.
+   ========================================================= */
+
+/* ---------- Theme colours (light) ---------- */
+:root {
+  --bg: #eef1f3;          /* chassis grey */
+  --bg-alt: #e2e8ec;      /* slightly deeper panel */
+  --surface: #ffffff;
+  --ink: #15232d;         /* main text */
+  --ink-soft: #46586a;    /* secondary text */
+  --line: #c9d3da;
+  --accent: #0b7a80;      /* cable teal */
+  --accent-strong: #08595e;
+  --accent-ink: #ffffff;
+  --led: #f2a33a;         /* amber status LED */
+  --radius: 14px;
+}
+
+/* ---------- Theme colours (dark) ---------- */
+body.dark-mode {
+  --bg: #0f1a21;
+  --bg-alt: #15242d;
+  --surface: #1a2c36;
+  --ink: #e8eff3;
+  --ink-soft: #a6b7c3;
+  --line: #2b4250;
+  --accent: #3fc1c9;
+  --accent-strong: #7fdce2;
+  --accent-ink: #072a2d;
+  --led: #f2a33a;
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px; /* keeps headings clear of the fixed navbar */
+}
+
+body {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+  transition: background-color .25s ease, color .25s ease;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+a { color: var(--accent); }
+a:hover { color: var(--accent-strong); }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Buttons ---------- */
+.btn-theme {
+  background: var(--accent);
+  border: 2px solid var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.btn-theme:hover, .btn-theme:focus {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+  color: var(--accent-ink);
+}
+
+.btn-outline-theme {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.btn-outline-theme:hover, .btn-outline-theme:focus {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* ---------- Navbar ---------- */
+.site-nav {
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  transition: background-color .25s ease;
+}
+.navbar-brand {
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+}
+.led {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--led);
+  box-shadow: 0 0 0 3px rgba(242, 163, 58, .25);
+}
+.site-nav .nav-link {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus { color: var(--accent); }
+.navbar-toggler { border-color: var(--line); }
+.navbar-toggler:focus { box-shadow: 0 0 0 3px var(--accent); }
+body.dark-mode .navbar-toggler-icon { filter: invert(1); }
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 8.5rem 0 5rem;
+}
+.greeting {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: .25rem;
+}
+.display-name {
+  font-weight: 800;
+  font-size: clamp(2.8rem, 8vw, 5.2rem);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+.role {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+.lead-text {
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+  max-width: 34rem;
+}
+
+/* Profile photo: square frame, full face visible, no cropping surprises */
+.photo-wrap {
+  position: relative;
+  max-width: 380px;
+  width: 100%;
+}
+.photo-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translate(14px, 14px);
+  border: 3px solid var(--accent);
+  border-radius: 22px;
+}
+.profile-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 22px;
+  background: var(--bg-alt);
+}
+.photo-tag {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .85rem;
+  font-weight: 600;
+  padding: .3rem .8rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+
+/* ---------- Sections ---------- */
+.section { padding: 5rem 0; }
+.section-alt { background: var(--bg-alt); }
+
+.section-title {
+  font-weight: 800;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  margin-bottom: .75rem;
+}
+.section-intro {
+  color: var(--ink-soft);
+  max-width: 38rem;
+  margin-bottom: 2rem;
+}
+
+/* ---------- About facts ---------- */
+.facts { margin: 0; }
+.fact {
+  padding: .9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.fact:first-child { padding-top: 0; }
+.fact dt {
+  font-size: .9rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.fact dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ---------- Skills ---------- */
+.skill-group {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.skill { margin-bottom: 1rem; }
+.skill-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: .95rem;
+  font-weight: 500;
+  margin-bottom: .3rem;
+}
+.progress {
+  height: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.progress-bar {
+  background: var(--accent);
+  border-radius: 999px;
+}
+
+/* ---------- Projects ---------- */
+.projects-block { margin-top: 5rem; }
+
+.filter-btn {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: .35rem 1rem;
+  margin-right: .4rem;
+  margin-bottom: .4rem;
+  font-weight: 500;
+}
+.filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+}
+.project-type {
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: .35rem;
+}
+.tech {
+  font-size: .9rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--line);
+  padding-top: .75rem;
+  margin-top: auto;
+  margin-bottom: 1rem;
+}
+.project-item.is-hidden { display: none; }
+
+/* ---------- Contact ---------- */
+.contact-list li {
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.contact-list span {
+  display: block;
+  font-size: .9rem;
+  color: var(--ink-soft);
+}
+.contact-form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+}
+.form-label { font-weight: 600; }
+.form-control {
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.form-control:focus {
+  background: var(--bg);
+  color: var(--ink);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(11, 122, 128, .25);
+}
+.form-control::placeholder { color: var(--ink-soft); opacity: .7; }
+.form-control.is-invalid { border-color: #c0392b; }
+
+/* Feedback colours (used by script.js) */
+#formFeedback { font-weight: 600; min-height: 1.5rem; }
+#formFeedback.error { color: #c0392b; }
+#formFeedback.success { color: #1e8e3e; }
+body.dark-mode #formFeedback.error { color: #ff8a7a; }
+body.dark-mode #formFeedback.success { color: #6fdc8c; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--line);
+  padding: 3rem 0 1.5rem;
+}
+.footer-name {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 1.3rem;
+}
+.site-footer hr { border-color: var(--line); opacity: 1; margin: 1.75rem 0 1rem; }
+.copyright { font-size: .9rem; color: var(--ink-soft); }
+
+/* ---------- Modal (dark mode support) ---------- */
+.modal-content {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.modal-header { border-bottom-color: var(--line); }
+body.dark-mode .btn-close { filter: invert(1); }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 991.98px) {
+  .hero { padding-top: 7rem; }
+  .site-nav .navbar-collapse { padding: .75rem 0 1rem; }
+}
+@media (max-width: 575.98px) {
+  .section { padding: 3.5rem 0; }
+  .photo-wrap { max-width: 300px; }
+  .contact-form { padding: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
